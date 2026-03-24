@@ -1,0 +1,96 @@
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: #f5f5f5;
+    font-size: 13px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: white;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo {
+    width: 127px;
+}
+
+.user-avatar {
+    width: 35px;
+    border-radius: 50%;
+}
+
+/* Post */
+.post {
+    background: white;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+/* Post header */
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.avatar {
+    width: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.name {
+    font-weight: bold;
+    margin: 0;
+    font-size: 13px;
+}
+
+.location {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Post image */
+.post-img {
+    width: 100%;
+}
+
+/* Icons */
+.post-icons {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.icon {
+    width: 23px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+/* ✅ Hover effect */
+.icon:hover {
+    opacity: 0.5;
+}
+
+/* Likes & caption */
+.likes {
+    font-weight: bold;
+    padding: 0 10px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.caption {
+    padding: 10px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.username {
+    font-weight: 700;
+}
